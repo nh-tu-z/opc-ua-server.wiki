@@ -1,5 +1,11 @@
 Welcome to the opc-ua-server wiki!
 
+## npm CLI note: 
++ Installing npm registry packages globally: `npm install -g`
++ Which packages are installed globally?: `npm ls -g`
++ Where are packages installed globally?: `npm root -g`
++ Where are shell scripts installed globally? `npm bin -g`
+
 ## References
 
 * Entry point for opcua in node - https://node-opcua.github.io/ 
